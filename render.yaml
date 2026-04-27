@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: neverlose-license-server
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: APP_ID
+        value: neverlose
+      - key: ADMIN_TOKEN
+        sync: false
